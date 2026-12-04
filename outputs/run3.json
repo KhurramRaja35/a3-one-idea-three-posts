@@ -1,0 +1,5 @@
+{
+  "linkedin": "Building a tool that calls two AI APIs and tracks the cost of each call was a learning curve I’m proud of.\n\nI started with a simple script, then added a cost logger that pulls pricing from each provider’s API. Now every inference is logged with its exact cost, giving me instant visibility into my spend.\n\nIt’s still early days, but seeing the numbers pop up in real time feels like a small win. I’m excited to iterate and share what I learn with the community. #AI #CostTracking #Learning",
+  "x": "Just launched my first tool that calls two AI APIs and logs the cost of each call. Feeling proud and excited to see how it helps me budget my AI usage. 🚀 #AI #CostTracking",
+  "instagram": "First AI cost tracker, and I’m already obsessed!\nBuilt a simple tool that calls two AI APIs and logs each call’s cost. It’s a small win, but it helps me stay on budget and learn more about pricing. #AI #CostTracking #TechTools #DeveloperLife #OpenAI #ChatGPT"
+}
